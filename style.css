@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Roboto' sans-serif ;
+}
+
+body{
+    width:100%;
+    height:100vh;
+    /* background: linear-gradient(210deg, #ddd, #fff); */
+    background: url('https://t3.ftcdn.net/jpg/03/55/60/70/360_F_355607062_zYMS8jaz4SfoykpWz5oViRVKL32IabTP.jpg');
+
+    display: grid;
+    place-content: center;
+}
+
+form{
+    width:400px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap:0.5em;
+}
+
+form h2{
+    margin-bottom: 5px;
+    color: transparent;
+    background:linear-gradient(to right, #2c3e50, #3498db);
+    background-clip: text;
+}
+
+form .input-field{
+    width:100%;
+    padding: 5px 3%;
+}
+
+form .input-field label{
+    font-size: 0.8em;
+    font-weight: 520;
+}
+
+form .input-field input[type='email'],
+form .input-field input[type='password'],
+form .input-field input[type='date']{
+    width:100%;
+    padding: 6px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border:2px solid gray;
+    outline:none;
+}
+
+form .input-field .radio-field{
+    width:100%;
+    display:flex;
+    align-items: center;
+    justify-content: start;
+    gap:1.5em;
+    margin-top: 5px;
+}
+
+form .input-field .radio-field .radio-box{
+    display:flex;
+    align-items: center;
+    justify-content: start;
+    gap:0.3em;
+}
+
+.input-field .radio-field .radio.box p{
+    font-size:0.8em;
+    font-weight: 490;
+}
+
+.input-field textarea{
+    width:100%;
+    margin-top: 2px;
+    outline:none;
+    border:2px solid #ddd;
+    border-radius:4px;
+    resize:none;
+}
+
+form button{
+    width:100%;
+    margin:10px 0;
+    padding: 10px;
+    background: linear-gradient(to right, #2c3e50, #3498db);
+    color: white;
+    font-weight: 510;
+    cursor:pointer;
+    border:2px solid #ddd;
+    border-radius: 4px;
+}
+
+form button:hover{
+    color: #111;
+}
+
+.input-field .radio-field .radio-box input[type='checkbox']:checked{
+    height:20px;
+    width:20px;
+    border-radius: 50%;
+}
+
+form .input-field:focus-within label{
+    /* color:blue; */
+    color: transparent;
+    background:linear-gradient(to right, #2c3e50, #3498db);
+    background-clip: text;
+}
+
+form .input-field:focus-within input,
+form .input-field:focus-within textarea
+{
+    border:2px solid blue;
+}
+
+@media (max-width: 480px) { form { width: 92vw; } }
